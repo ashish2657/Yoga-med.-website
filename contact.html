@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Alternative Medicine</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        
+        /* Main Section Styling */
+        .contact-header {
+            text-align: center;
+            background: #84b190; url('') no-repeat center center/cover;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .contact-header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-header p {
+            font-size: 1.2rem;
+        }
+
+        /* Contact Form Section */
+        .contact-form {
+            background: #fff;
+            margin: 40px auto;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            text-align: center;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .contact-form button {
+            padding: 10px 20px;
+            background-color: #84b190;;
+            color:#fffdfb;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .contact-form button:hover {
+            background-color: rgb(6, 56, 6)
+        }
+        footer {
+            background: #52796f;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .contact-header p {
+                font-size: 1rem;
+            }
+
+            .contact-form {
+                padding: 20px 10px;
+            }
+
+            .contact-info h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+   
+    <!-- Contact Us Header -->
+    <header class="contact-header">
+        <h1>Contact Us</h1>
+        <p>Were here to answer your questions and help you on your wellness journey.</p>
+    </header>
+
+    <!-- Contact Form -->
+    <section class="contact-form">
+        <h2>Send Us a Message</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2024 alternative-medicine. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

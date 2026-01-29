@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternative Medicine</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            position: absolute;
+            top: 20px;
+            right: 40px; /* Shifted to the right */
+            z-index: 2;
+            background-color: rgba(0, 0, 0, 0.6);
+	        display: flex;/*flexbox to control positioning of navbar*/
+	        justify-content: space-between; /* Aligns navbar items to the left and right */
+        }
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            background-color: #EDE8E5;
+            padding: 0;
+        }
+        .navbar ul li {
+            margin: 0 20px;
+        }
+        .navbar li a {
+            text-decoration: none;
+            color: #111;
+            font-size: 18px;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .navbar li a:hover {
+            color: #f39c12;
+            transform: scale(1.1);
+        }
+
+        /* About Section Styling */
+        .about-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 50px;
+            background-color: #EDE8E5;
+            min-height: 100vh;
+            animation: fadeIn 1s ease-in-out;
+        }
+        .text-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .text-content p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            max-width: 600px;
+        }
+        .image-container img {
+            max-width: 100%;
+            border-radius: 10px;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+        .image-container img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Alternative Medicine Section Styling */
+        .alternative-section {
+            padding: 50px;
+            background-color: #F4F4F4;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        .alternative-section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #03430b;
+        }
+        .alternative-section p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .alternative-section img {
+            max-width: 300px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Benefits Section Styling */
+        .benefits-section {
+            padding: 50px;
+            background-color: #F4F4F4;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        .benefits-section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #03430b;
+        }
+        .benefits-section ul {
+            list-style: disc;
+            margin: 0 auto;
+            padding: 0;
+            max-width: 600px;
+            text-align: left;
+        }
+        .benefits-section ul li {
+            font-size: 1.1rem;
+            margin: 10px 0;
+        }
+        footer {
+            background: #52796f;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+
+        /* Keyframes for fade-in effect */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="index.html"> Offering</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="text-content">
+            <h1>About Us</h1>
+            <p>
+                 Here, we strive to bring positivity and balance to your life.
+                Learn more about our mission, values, and the journey that inspires us to help you
+                achieve mindfulness and serenity.
+            </p>
+        </div>
+        <div class="image-container">
+            <img src="img/about us.jpg" alt="Meditation Illustration">
+        </div>
+    </section>
+
+    <!-- Alternative Medicine Section -->
+    <section id="alternative-medicine" class="alternative-section">
+        <h2>What is Alternative Medicine?</h2>
+        <p>
+            Alternative medicine is a holistic approach to health that focuses on treating the mind, body, and spirit. 
+            It includes practices such as herbal remedies, yoga therapy, lifestyle changes, and sound therapy, offering natural 
+            healing and promoting overall well-being.
+        </p>
+        <img src="Am.png" alt="Alternative Medicine">
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section">
+        <h2>Why Choose Alternative Medicine?</h2>
+        <ul>
+            <li>Focuses on prevention and natural healing.</li>
+            <li>Reduces reliance on synthetic drugs.</li>
+            <li>Promotes mental and physical harmony.</li>
+            <li>Personalized treatments tailored to your needs.</li>
+        </ul>
+    </section>
+    <footer>
+        <p>&copy; 2024 alternative-medicine. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
